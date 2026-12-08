@@ -1,0 +1,36 @@
+{
+  "order": [
+    {
+      "sku": "BRACKET",
+      "ordered": 16,
+      "unit": 899
+    }
+  ],
+  "receipts": [
+    {
+      "id": "R1",
+      "sku": "BRACKET",
+      "quantity": 6
+    },
+    {
+      "id": "R2",
+      "sku": "BRACKET",
+      "quantity": 5
+    }
+  ],
+  "invoices": [
+    {
+      "id": "I1",
+      "sku": "BRACKET",
+      "quantity": 10,
+      "unit": 899
+    },
+    {
+      "id": "I2",
+      "sku": "BRACKET",
+      "quantity": 2,
+      "unit": 899
+    }
+  ],
+  "tolerance": 50
+}
